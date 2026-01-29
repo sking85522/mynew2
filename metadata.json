@@ -1,0 +1,5 @@
+{
+  "name": "Node2PHP Converter",
+  "description": "A high-performance utility to intelligently translate Node.js code snippets into clean, idiomatic PHP code using Gemini 3.",
+  "requestFramePermissions": []
+}
